@@ -1,0 +1,25 @@
+With Melanie Hughes, we will discuss how international monitoring and advocacy is increasingly driven by global indices and report cards that rate and rank countries. IGOs such as the United Nations, the EU, and the World Bank use country-level data to identify global leaders and to “name and shame” countries that lag behind. Increasingly, NGOs, foundations, and corporations are also getting in the game by collecting new data, constructing indicators, compiling indices, and creating interfaces for data visualization and analysis of country performance. Academics engage in this process in various ways, from consulting on the production of data to using the resulting measures in social scientific research. In this unit, we will consider how the politics of producing country indicators influences social scientific research and our understanding of global inequalities. We will examine the variety of actors (e.g., governments, IGOs, NGOs, foundations, corporations) that are increasingly involved in the production of cross-national data today and consider how these actors influence what data exist – and what data do not exist – and why. We will consider how the ranking of countries shapes data availability and social science methodology. To make our examination more concrete, we will focus on global indicators of gender inequality and two cases: 1) global monitoring of the UN’s Sustainable Development Goals related to gender equality; and 2) the creation and use of the Woodrow Wilson Center’s Global Women’s Leadership Initiative Index.
+
+Content to Prepare
+
+Cueva Beteta, Hanny. “What is Missing in Measures of Women’s Empowerment?” Journal of Human Development 7, no. 2 (2006): 221–241.
+Mecatti, Fulvia, Franca Crippa, and Patrizia Farina. “A Special Gen(d)re of Statistics: Roots, Development and Methodological Prospects of Gender Statistics.” International Statistical Review 80, no. 3 (2012): 452–467.
+Weber, Heloise. “Politics of ‘Leaving No One Behind’: Contesting the 2030 Sustainable Development Goals Agenda.” Globalizations 14, no.3 (2017): 399–414.
+
+Activity to Prepare
+We will discuss the research process that generated the Woodrow Wilson Center’s Women in Public Service Project and its Global Women’s Leadership Initiative Index. We will look at the index design, peel back the layers to understand its construction, evaluate what data and indicators are missing, and see how the data are being showcased through the Woodrow Wilson Center’s data interface.
+
+Skim the following . Play around with the index page and the platform to compare countries and consider the data: what’s there, what’s not there. How does the tool match with the stated goals of promoting gender equality globally? Think about this in terms of the mode of data production, how their concerns shape the data that’s made, ideologies involved, etc...
+
+Women in Public Service Project, “Roadmap to 50/50: Power and Parity in Women’s Leadership (https://www.wilsoncenter.org/sites/default/files/media/documents/publication/roadmap_to_50x50-_power_and_parity_in_womens_leadership.pdf),” 2018.
+
+Women in Public Service Project, “Global Women’s Leadership Initiative Index Methodology,” 2018.
+http://data.50x50movement.org/index/methodology#missing_data (THIS LINK IS INCORRECT, SHACK, IF YOU CAN LOCATE THE CORRECT ONE, THAT WOULD BE AMAZING)
+
+
+We will study the research process that generated the Woodrow Wilson Center’s Women in Public Service Project and its Global Women’s Leadership Initiative Index. We will look at the index design, peel back the layers to understand its construction, evaluate what data and indicators are missing, and see how the data are being showcased through the Woodrow Wilson Center’s data interface.
+We will begin by exploring the data portal, which offers report cards http://data.50x50movement.org/countries and enables direct country-to-country comparisons http://data.50x50movement.org/comparison. (THESE LINKS ARE INCORRECT, SHACK, IF YOU CAN LOCATE THE CORRECT ONES, THAT WOULD BE AMAZING)
+Then, individually or in small groups, choose a dimension of gender inequality (e.g., education, labor force, health, politics) for the assessment exercise. 
+What do you want to know? Brainstorm what indicators could be most important or useful to assess gender inequality in that domain;
+What’s available to answer that question? Investigate the availability of cross-national indicators for that domain in the largest and most widely used data sources (assessing what is and what is not available); and analyze country and temporal coverage for the indicators that exist;
+How do the politics of data availability affect researchers? Identify possible social, economic, and/or political forces that might explain what data are present or missing; and explain how identified patterns in data availability might shape the kinds of research questions social scientists could ask.
