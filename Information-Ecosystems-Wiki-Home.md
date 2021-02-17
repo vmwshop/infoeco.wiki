@@ -1,3 +1,3 @@
-## Welcome to the wiki for Information Ecosystems: Creating Data (and Absence) From the Quantitative to the Digital Age, a Mellon Sawyer Seminar Series at the  University of Pittsburgh!
+Welcome to the wiki for **_Information Ecosystems: Creating Data (and Absence) From the Quantitative to the Digital Age_**,a Mellon Sawyer Seminar Series at the  University of Pittsburgh
 
-This is a sample page, to better see what exactly can be done with this wiki format!
+This wiki is designed to provide context, shortcuts, and supporting materials for the content of InfoEco. From here, you will be able to access tutorials, data collections, and 
